@@ -1,0 +1,6 @@
+{
+  "name": "Save Yourself",
+  "description": "Privacy-first digital wellbeing and DNS-based protection app with guided Private DNS setup, PIN security, trusted adult controls, focus mode, and transparent monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

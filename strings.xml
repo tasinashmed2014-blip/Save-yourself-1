@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Save Yourself</string>
+    <string name="tagline">Privacy-first digital wellbeing &amp; DNS protection</string>
+    <string name="notification_channel_protection">Protection &amp; Tamper Alerts</string>
+    <string name="notification_channel_protection_desc">Alerts when DNS verification status changes or protection is interrupted.</string>
+    <string name="notification_channel_wellbeing">Focus &amp; Wellbeing Reminders</string>
+    <string name="notification_channel_wellbeing_desc">Supportive focus session completions and daily wellbeing check-ins.</string>
+    <string name="default_motivation">Every calm choice strengthens your focus and peace of mind.</string>
+    <string name="dns_limitations_notice">DNS filtering blocks known domains at the network layer, but cannot inspect individual pages, images, videos, or inside encrypted app feeds.</string>
+    <string name="privacy_commitment">Zero browsing history collected. All rules, focus logs, and hashed PINs stay locally on your device.</string>
+    <string name="notification_channel_vpn">Local DNS Protection Service</string>
+    <string name="notification_channel_vpn_desc">Persistent status while the user-consented DNS-only filter VPN is active.</string>
+    <string name="motiva_ai_name">Motiva AI</string>
+    <string name="motiva_ai_tagline">Strict but supportive motivation coach</string>
+    <string name="motiva_ai_privacy_notice">When you send a chat message, only your message text (and an optional personal goal if you explicitly enable it) is processed by Gemini AI via Firebase. Your Personal Streak tracker, Trusted Adult settings, and DNS history are never sent automatically.</string>
+    <string name="motiva_ai_safety_notice">Motiva AI is a digital motivation companion, not a doctor, therapist, or emergency service. If you are experiencing serious emotional distress, please reach out to a trusted adult or local support professional.</string>
+</resources>
